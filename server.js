@@ -1,5 +1,4 @@
 // server.js
-import 'dotenv/config';  // 🆕 load .env (install: npm install dotenv)
 import express from "express";
 import axios from "axios";
 import path from "path";
